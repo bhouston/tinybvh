@@ -424,3 +424,5 @@ FodyWeavers.xsd
 
 # Mac Finder fluff
 .DS_Store
+# build output of examples/webgpu/build.sh
+examples/webgpu/bvh.js

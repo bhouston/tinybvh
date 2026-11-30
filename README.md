@@ -221,7 +221,7 @@ The [examples folder](https://github.com/jbikker/tinybvh/tree/main/examples) has
 
 # GPU and platforms
 
-GPU traversal examples are provided for OpenCL, OpenGL compute, DirectX12 and Vulkan. `kernels/traverse_cwbvh.slang` is a [Slang](https://shader-slang.org) port of CWBVH traversal (by [Daniel Johansson](https://github.com/djohansson)), which compiles to SPIR-V, Metal, HLSL and the other Slang targets. For OpenCL, `tiny_ocl.h` is a single-header helper that selects a device, loads and compiles kernels (with include expansion, user defines and vendor/architecture `#define`s) and manages host/device buffers, including device-only ones. It links `OpenCL.lib` from the 'external' folder; `tiny_bvh.h` itself stays dependency-free.
+GPU traversal examples are provided for OpenCL, OpenGL compute, DirectX12 and Vulkan. `kernels/traverse_cwbvh.slang` is a [Slang](https://shader-slang.org) port of CWBVH traversal (by [Daniel Johansson](https://github.com/djohansson)), which compiles to SPIR-V, Metal, HLSL and the other Slang targets. `kernels/traverse_cwbvh.wgsl`, `traverse_bvh2.wgsl` and `traverse_tlas.wgsl` are WGSL ports of the OpenCL kernels for WebGPU; [examples/webgpu](https://github.com/jbikker/tinybvh/tree/main/examples/webgpu) builds a scene with TinyBVH in WebAssembly, checks them against the CPU and renders it in the browser. For OpenCL, `tiny_ocl.h` is a single-header helper that selects a device, loads and compiles kernels (with include expansion, user defines and vendor/architecture `#define`s) and manages host/device buffers, including device-only ones. It links `OpenCL.lib` from the 'external' folder; `tiny_bvh.h` itself stays dependency-free.
 
 ![Bistro](images/combined.jpg)
 
